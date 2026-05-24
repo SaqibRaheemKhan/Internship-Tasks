@@ -1,0 +1,19 @@
+{
+  "name": "week4-security-hardening",
+  "version": "1.0.0",
+  "description": "Cybersecurity internship Week 4 assignment: Fail2Ban monitoring, Express API hardening, and security headers.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "upload:github": "node scripts/upload-to-github.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.3",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^7.2.0"
+  }
+}
